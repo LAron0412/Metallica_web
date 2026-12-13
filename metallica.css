@@ -29,7 +29,7 @@ h1 {
     text-transform: uppercase;
     letter-spacing: 2px;
     margin-top: 0;
-    border-bottom: 3px solid #b30000;
+    border-bottom: 3px solid #ED981B;
     padding-bottom: 10px;
     text-align: center;
     font-family: 'Times New Roman', Times, serif
@@ -37,20 +37,21 @@ h1 {
 
 h2,
 .címsor2 {
-    color: #ff3333;
-    border-bottom: 2px solid #333;
+    color:  #ED981B;
+    border-bottom: 2px solid #4b4a4a;
     padding-bottom: 5px;
     margin-top: 0px;
+    transition: 0.3s;
 }
 
 a {
-    color: #ff4d4d;
+    color:  #ED981B;
     text-decoration: none;
     font-weight: bold;
 }
 
 a:hover {
-    color: #ff1a1a;
+    color:  #ED981B;
     text-decoration: underline;
 }
 
@@ -66,6 +67,10 @@ a:hover {
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.8);
 }
 
+.kep1:hover{
+    transform: scale(1.03, 1.03)
+}
+
 .kep2 {
      display: block;
     max-width: 500px;
@@ -77,12 +82,17 @@ a:hover {
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.8);
 }
 
+.kep2:hover{
+    transform: scale(1.03, 1.03)
+}
+
 
 ul {
-    background-color: #1a1a1a;
+    background-color: #1f1f1f;
     padding: 15px 15px 15px 30px;
-    border-left: 4px solid #b30000;
+    border-left: 4px solid  #ED981B;
     border-radius: 4px;
+    transition: 0.5s;
 }
 
 li {
@@ -105,15 +115,20 @@ td {
 }
 
 th {
-    background-color: #b40707;
+    background-color:  #ED981B;
     color: #ffffff;
     text-transform: uppercase;
     font-size: 0.9em;
     letter-spacing: 1px;
 }
 
+tr {
+    transition: 0.5s;
+}
+
 tr:hover {
     background-color: #2e2e2e;
+    transform: scale(1.01, 1.01)
 }
 
 td {
@@ -143,7 +158,7 @@ td {
 }
 
 .szalagmenu a:hover {
-    background-color: #b40707;
+    background-color:  #ED981B;
     color: white;
 }
 
@@ -166,7 +181,7 @@ h3 {
     text-align: center;
     margin-top: 100px;
     font-style: italic;
-    border-bottom: 2px solid #b40707;
+    border-bottom: 2px solid  #ED981B;
 }
 
 h4 {
@@ -201,11 +216,23 @@ img {
 .bal {
     float: left;
     padding-right: 20px;
-    border-left: 4px solid #b30000;
+    border-left: 4px solid  #ED981B;
 }
 
 .jobb {
     float: right;
     padding-left: 20px;
-    border-right: 4px solid #b30000;
+    border-right: 4px solid  #ED981B;
+}
+
+ul:hover {
+    transform: scale(1.01, 1.01)
+}
+
+img:hover {
+    transform: scale(1.02, 1.02)
+}
+
+h2:hover {
+    transform: scale(1.01, 1.01)
 }
